@@ -5,93 +5,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox-Services</title>
+    <link rel="stylesheet" href="./Stylesheet/Style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    </head>
+</head>
 
 <body>
-    
- <nav>
-        <div>
-    
-       <a href="index.html">Home</a>
-        |
-       <a href="Menu.html">Menu</a>
-       |
-       <a href="About.html">About</a>
-       |
-       <a href="Services.html"> Services</a>
-       |
-       <a href="Contact.html">Contact</a>
-       </div>
+    <nav class="NavBar-Container">
+        <div class="NavBar">
+            <h1 class="logo">
+                <img src="./assets/images/logo.jpg" height="40" width="40" alt="BiteBox">
+                <span>BiteBox</span>
+            </h1>
+            <div class="nav-links">
+                <a class="links" href="index.html">Home</a>
+                <span>|</span>
+                <a class="links" href="Menu.html">Menu</a>
+                <span>|</span>
+                <a class="links" href="About.html">About</a>
+                <span>|</span>
+                <a class="links active" href="Services.html">Services</a>
+                <span>|</span>
+                <a class="links" href="Contact.html">Contact</a>
+                <a href="./Login.html" class="Login-link"><button class="Login-btn">Login</button></a>
+            </div>
+        </div>
     </nav>
 
-    
-    <main>
-        <section>
+    <main class="services-page">
+        <section class="services-hero">
+            <p class="services-eyebrow">What we offer</p>
             <h1>Our Services</h1>
-            <p> write our services complete it </p>
+            <p>Fresh food, reliable delivery and warm hospitality—all from one place.</p>
         </section>
 
-        <section>
-            <!--first card -->
-            <div>
-                <i class="fa-solid fa-truck"></i>
-                <h2>Track your order</h2>
-                <p>about order</p>
+        <section class="services-grid" aria-label="BiteBox services">
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-truck"></i></div>
+                <h2>Track Your Order</h2>
+                <p>Follow your meal from our kitchen to your doorstep with quick and reliable delivery updates.</p>
+                <a href="./orderprocessing.html">Track now <span aria-hidden="true">→</span></a>
             </div>
 
-            <!-- second card -->
-            <div>
-            <i class="fa-solid fa-hotel"></i>
-            <h2>our Hotels</h2>
-            <p>if you want to our services present come to our hotel</p>
-            </div>
-        </section>
-
-        <section>
-            <div>
-                <h2> Lorem, ipsum dolor.</h2>
-                <p>for go to the menu page when user click the button go to menu pagge </p>
-            </div>
-
-            <div>
-             <a href="./menu.html"><button>Order Now</button></a>
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-hotel"></i></div>
+                <h2>Visit Our Restaurant</h2>
+                <p>Enjoy freshly prepared dishes and friendly service at our BiteBox restaurant in Pune.</p>
+                <a href="./Contact.html">Find us <span aria-hidden="true">→</span></a>
             </div>
         </section>
 
+        <section class="services-cta">
+            <div class="services-cta-content">
+                <p class="services-eyebrow">Hungry already?</p>
+                <h2>Explore our menu and order your favourite meal.</h2>
+                <p>Discover delicious pizzas, burgers, fries and more, made fresh for every order.</p>
+            </div>
+            <a class="services-cta-button" href="./Menu.html">Order Now</a>
+        </section>
     </main>
 
-    <footer>
-        <div>
-            <div>
-                <h3><img src="./assets/images/logo.jpg" alt="Food logo" height="20" width="20"><mark>BiteBox</mark></h3>
-            </div>
+    <footer class="services-footer">
+        <div class="services-footer-brand">
+            <h3><img src="./assets/images/logo.jpg" alt="BiteBox"><span>BiteBox</span></h3>
+            <p>Fresh Food. Fast Delivery.</p>
         </div>
-        <div>
-            <ul>
-                <li>Home</li>
-                <li>Menu</li>
-                <li>About</li>
-                <li>services</li>
-                <li>Contact</li>
-            </ul>
+        <ul class="services-footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./Menu.html">Menu</a></li>
+            <li><a href="./About.html">About</a></li>
+            <li><a href="./Services.html">Services</a></li>
+            <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+        <div class="services-footer-contact">
+            <h2>Contact</h2>
+            <p>Phone: 8765543222</p>
+            <p>Email: cgy@gmail.com</p>
+            <p>Address: 34, Pune</p>
         </div>
-        <div>
-            <div>
-                @BiteBox
-            </div>
-            <div>
-                <h2>Contact</h2>
-                <p>Phone No: 8765543222</p>
-                <p>Email: cgy@gmail.com </p>
-                <p>Address: xyz flat,34, Pune</p>
-            </div>
-        </div>
+        <p class="services-copyright">&copy; 2026 BiteBox. All Rights Reserved.</p>
     </footer>
-
-
-
-    
 </body>
 
 </html>

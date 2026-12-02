@@ -5,59 +5,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox-Registration</title>
+    <link rel="stylesheet" href="./Stylesheet/Style.css">
 </head>
 
 <body>
-    <main>
+    <main class="registration-page">
+        <section class="registration-card" aria-labelledby="registration-title">
+            <aside class="registration-banner">
+                <img src="./assets/images/logo.jpg" alt="BiteBox logo">
+                <p>Join BiteBox</p>
+                <h1 id="registration-title">Fresh food is just one account away.</h1>
+                <span>Create your account and start ordering.</span>
+            </aside>
 
-        <div>
-            <div>
-                <h1>Welcome To BiteBox</h1>
+            <div class="registration-form-wrap">
+                <div class="registration-heading">
+                    <p>Welcome To BiteBox</p>
+                    <h2>Create an account</h2>
+                </div>
+
+                <form class="registration-form" action="./Login.html">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="name">Name</label>
+                            <input id="name" type="text" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input id="email" type="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="password">Password</label>
+                            <input id="password" type="password" placeholder="Enter password" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="confirm-password">Confirm password</label>
+                            <input id="confirm-password" type="password" placeholder="Confirm password" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="age">Age</label>
+                            <input id="age" type="number" min="1" max="120" placeholder="Enter your age" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="dob">Date of birth</label>
+                            <input id="dob" type="date" required>
+                        </div>
+
+                        <fieldset class="gender-field">
+                            <legend>Select gender</legend>
+                            <label><input type="radio" name="gender" value="male"> Male</label>
+                            <label><input type="radio" name="gender" value="female"> Female</label>
+                        </fieldset>
+
+                        <div class="form-field">
+                            <label for="phone">Phone number</label>
+                            <input id="phone" type="tel" placeholder="Enter phone number">
+                        </div>
+
+                        <div class="form-field address-field">
+                            <label for="address">Address</label>
+                            <input id="address" type="text" placeholder="Enter address">
+                        </div>
+                    </div>
+
+                    <button class="registration-submit" type="submit">Create account</button>
+                    <p class="registration-login">Already have an account? <a href="./Login.html">Login</a></p>
+                </form>
             </div>
-            <form>
-
-                <div>
-                    <label>Name : </label>
-                    <input type="text" placeholder="Enter your Name" required>
-                    <br><br>
-                    <label>Email : </label>
-                    <input type="email" placeholder="Enter Email" required>
-
-                </div>
-                <br><br>
-                <div>
-                    <label>Password : </label>
-                    <input type="password" placeholder="Enter password" required>
-                    <br><br>
-                    <label>Conformed Passwod </label>
-                    <input type="password" placeholder="Conformed password" required>
-                </div>
-                <br><br>
-
-                <div>
-                    <label>Age : </label>
-                    <input type="number" placeholder="Enter your Age" required>
-                    <br><br>
-                    <div>
-                    <label>Select Gender </label>
-                    <input type="radio" value="male" ><label>Male</label>
-                    <input type="radio" value="female" ><label>female</label>
-                    </div>
-                    <br><br>
-                    <div>
-                    <label>DOB : </label>
-                    <input type="date" placeholder="Enter DOB" required>
-                    </div>
-                    <br><br>
-                    <label>Address : </label>
-                    <input type="text" placeholder="Enter Address">
-                    <br><br>
-                    <label>Phone No : </label>
-                    <input type="number" placeholder="Enter Phone No" >
-                    <br><br>
-                    <a href="./Login.html"><button>Register</button></a>
-            </form>
-        </div>
+        </section>
     </main>
 </body>
 
