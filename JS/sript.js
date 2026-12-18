@@ -43,3 +43,49 @@ for (let i = "1"; i<=3; i++){
     let quantity = prompt("Enter your Quantity :");
     console.log(foodItem+"."+quantity);
 }
+
+
+// function addToCart(button){
+//     let card = button.closest(".card");
+
+//     let name = card.querySelector("h3").innerText;
+//     let price = number (card.querySelector(".price").innerText);
+//     let image = card.querySelector("img").getAttribute("src");
+//     let description = card.querySelector("p").innerText;
+
+
+
+//     let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+//     let existingItem;
+    
+//     for (let i = 0; i < cart.length; i++) {
+//         if (cart [i] && cart[i].name === card.name) {
+//             existingItem = cart[i];
+//             break;
+//         }
+
+//         if (existingItem) {
+//             existingItem.quantity ++;
+//         }else {
+//             let foodItem = {
+//                 name: card.name,
+//                 price: card.price,
+//                 image: card.image,
+//                 description: card.description,
+//                 quantity: 1
+//             };
+//             cart.push(foodItem);
+//         }
+
+
+//         localStorage.setItem("cart", JSON.stringify(cart));
+//         alert("Item added to cart!");
+
+    
+// }
+
+function addToCart(button) {
+    let card = button.closest(".Card");
+    console.log(card);
+}
