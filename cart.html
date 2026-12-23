@@ -4,188 +4,157 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Your Cart | BiteBox</title>
     <link rel="stylesheet" href="./Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow&family=Felipa&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <header>
-        <nav>
-        <div>
-            <h1><img src="./assets/images/logo.jpg" height="40" width="40"><mark>BiteBox</mark></h1>
-            <a href="index.html">Home</a>
-            |
-            <a href="Menu.html">Menu</a>
-            |
-            <a href="About.html">About</a>
-            |
-            <a href="Services.html"> Services</a>
-            |
-            <a href="Contact.html">Contact</a>
-
-
-            <a href="./Login.html"><button>Login</button></a>
-
-
+    <nav class="navbar-container">
+        <div class="nav-bar">
+            <div>
+                <h1 class="logo"><img src="./assets/images/logo.jpg" height="40" width="40" alt=""><span>BiteBox</span></h1>
+            </div>
+            <div class="nav-links">
+                <a class="link" href="index.html">Home</a>
+                |
+                <a class="link" href="Menu.html">Menu</a>
+                |
+                <a class="link" href="About.html">About</a>
+                |
+                <a class="link" href="Services.html">Services</a>
+                |
+                <a class="link" href="Contact.html">Contact</a>
+                <a class="link cart-nav-link" href="cart.html" aria-current="page">Cart</a>
+                <a class="login-link" href="Login.html"><button class="login-btn" type="button">Login</button></a>
+            </div>
         </div>
     </nav>
 
-
-    </header>
-
-    <!-- main section -->
-    <main>
-
-        <section>
+    <main class="cart-main">
+        <section class="cart-heading">
+            <p class="cart-eyebrow">YOUR BITEBOX ORDER</p>
             <h2>My Cart</h2>
-            <p>Review your food items before placing the Order.</p>
+            <p>Review your favourites before they make their way to you.</p>
+        </section>
 
-            <!-- cart itmes -->
+        <div class="cart-layout">
+            <section class="cart-items" aria-labelledby="cart-items-title">
+                <div class="cart-section-heading">
+                    <h2 id="cart-items-title">Your items <span>3 items</span></h2>
+                    <a href="./Menu.html">Continue shopping <span aria-hidden="true">&rarr;</span></a>
+                </div>
 
-            <div>
-                <!-- food item one -->
-                <article>
-                    <img src="./assets/images/pizzaindex.jpg" alt="Pizza" height="300" width="300">
-                    <h2>Pizza</h2>
-                    <p>
-                    <ul>
-                        <li> Panir Tikka</li>
-                        <li>White Sauce</li>
-                        <li>Vegetarian/Vegan Patties</li>
-                    </ul>
-                    </p>
-                    <p>Rs.<del>499</del> / <strong>249</strong></p>
-
+                <article class="cart-item">
+                    <img src="./assets/images/pizzaindex.jpg" alt="Paneer tikka pizza">
+                    <div class="cart-item-info">
+                        <p class="cart-item-category">BiteBox favourite</p>
+                        <h3>Paneer Tikka Pizza</h3>
+                        <p>Paneer tikka, white sauce, and a golden, cheesy crust.</p>
+                        <span class="cart-quantity">Qty: 1</span>
+                    </div>
+                    <p class="cart-item-price">Rs. 249</p>
                 </article>
 
-                <!-- second food  -->
-                <article>
-                  <img src="./assets/images/burgerindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Classic Burger</h2>
-                <p>
-                <ul>
-                    <li>Commercial Griddle / Flat-top Grill</li>
-                    <li>Melty cheese</li>
-                    <li>Vegetarian/Vegan Patties</li>
-
-                </ul>
-            </p>
-                <p>Rs.<del>499</del> / <strong>249</strong></p>
-                
-
+                <article class="cart-item">
+                    <img src="./assets/images/burgerindex.jpg" alt="Classic burger with melted cheese">
+                    <div class="cart-item-info">
+                        <p class="cart-item-category">Grill-made goodness</p>
+                        <h3>Classic Burger</h3>
+                        <p>Griddled patty, melty cheese, and fresh, tasty layers.</p>
+                        <span class="cart-quantity">Qty: 1</span>
+                    </div>
+                    <p class="cart-item-price">Rs. 249</p>
                 </article>
 
-                <!-- third -->
-                 <article>
-                    <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
-                <p>
-                <ul>
-                    <li>Regular Fries</li>
-                    <li>Sauce / Mayo</li>
-                    <li>Vegetarian/Vegan Patties</li>
+                <article class="cart-item">
+                    <img src="./assets/images/friesindex.jpg" alt="Crispy golden fries">
+                    <div class="cart-item-info">
+                        <p class="cart-item-category">The perfect side</p>
+                        <h3>Classic Fries</h3>
+                        <p>Crispy regular fries served with your choice of sauce.</p>
+                        <span class="cart-quantity">Qty: 1</span>
+                    </div>
+                    <p class="cart-item-price">Rs. 249</p>
+                </article>
 
-                </ul>
-                </p>
-                
-                <p>Rs.<del>499</del> / <strong>249</strong></p>
-                
-                 </article>
-            </div>
+                <a class="cart-back-link" href="./Menu.html"><span aria-hidden="true">&larr;</span> Browse the menu</a>
+            </section>
 
-            <a href="./Menu.html"> Continue shopping</a>
-        </section>
+            <aside class="cart-sidebar">
+                <section class="order-summary" aria-labelledby="summary-title">
+                    <h2 id="summary-title">Order summary</h2>
+                    <p class="summary-note">A little happiness, almost at your door.</p>
 
-<!-- order Summery -->
-        <section>
+                    <div class="coupon-box">
+                        <label for="coupon-code">Have a coupon?</label>
+                        <div class="coupon-entry">
+                            <input id="coupon-code" type="text" placeholder="Enter code" autocomplete="off">
+                            <button type="button">Apply</button>
+                        </div>
+                        <p>Try <strong>BITE20</strong> for a special offer.</p>
+                    </div>
 
-            <h2>Order Detais</h2>
-            <!-- cupon section -->
-             <div>
-                <h3>Apply Coupon</h3>
-                <input type="text " placeholder="Enter coupen code">
-                <button>Apply Coupon</button>
-             </div>
+                    <div class="summary-lines">
+                        <div><span>Subtotal</span><span>Rs. 747</span></div>
+                        <div><span>Delivery</span><span>Rs. 40</span></div>
+                        <div><span>Taxes &amp; charges</span><span>Rs. 35</span></div>
+                        <div class="summary-discount"><span>Discount</span><span>- Rs. 50</span></div>
+                    </div>
 
-             <div>
-                <div>
-                    <span>  Subtotal :</span>
-                    <span>Rs 500</span>
-                </div>
+                    <div class="summary-total">
+                        <span>Total amount</span>
+                        <strong>Rs. 772</strong>
+                    </div>
 
-                <div>
-                    <span>delivery charges</span>
-                    <span>Rs 40</span>
-                </div>
-                <div>
-                    <span>taxes and charges</span>
-                    <span> Rs 35</span>
-                </div>
+                    <a class="checkout-button" href="./orderprocessing.html">Proceed to checkout <span aria-hidden="true">&rarr;</span></a>
+                    <p class="secure-checkout">Freshly prepared with care, delivered with love.</p>
+                </section>
 
-                <div>
-                    <span>Discount</span>
-                    <span>- Rs 50</span>
-                </div>
-
-                <hr>
-                 
-                <div>
-                    <strong>Total Amount </strong>
-                <strong>Rs .525 </strong>
-             </div>
-
-             <button>Proceed to check out</button>
-        </section>
-
-    <!-- delivery section -->
-        <section>
-            <h2>Delivery Address</h2>
-
-            <div>
-                <h3>Home</h3>
-                <p>p1- Itvedant ,FC road pune ,Maharashtra   </p>
-                <p>Phone No. +9775435678</p>
-            </div>
-        </section>
+                <section class="delivery-card" aria-labelledby="delivery-title">
+                    <div class="delivery-heading">
+                        <span class="delivery-icon" aria-hidden="true">&#9679;</span>
+                        <div>
+                            <p>DELIVERING TO</p>
+                            <h2 id="delivery-title">Home</h2>
+                        </div>
+                    </div>
+                    <p>Itvedant, FC Road, Pune, Maharashtra</p>
+                    <p>Phone: +91 98765 43210</p>
+                    <a href="./Contact.html">Change address</a>
+                </section>
+            </aside>
+        </div>
     </main>
 
-
-      <footer>
+    <footer class="footer-links">
         <div>
-            <div>
-                <h3><img src="./assets/images/logo.jpg" alt="Food logo" height="20" width="20"><mark>BiteBox</mark></h3>
-            </div>
+            <h3><img src="./assets/images/logo.jpg" alt="" height="20" width="20">BiteBox</h3>
         </div>
         <div>
             <h3>Quick Links</h3>
             <ul>
-
-                <li> <a href="./index.html"></a>Home</li>
-                <li><a href="./Menu.html"></a>Menu</li>
-                <li><a href="./About.html"></a>About</li>
-                <li><a href="./Services.html"></a>services</li>
-                <li><a href="./Contact.html"></a>Contact</li>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./Menu.html">Menu</a></li>
+                <li><a href="./About.html">About</a></li>
+                <li><a href="./Services.html">Services</a></li>
+                <li><a href="./Contact.html">Contact</a></li>
             </ul>
         </div>
-        <!-- link two -->
         <div>
-            <h3>
-                Customer Services
-            </h3>
+            <h3>Customer Services</h3>
             <ul>
                 <li>Track Order</li>
-                <li>FAQs </li>
-                <li>Shipping Policyes </li>
-                <li>Return Policyes </li>
-                <li>Term And Conditions </li>
-
+                <li>FAQs</li>
+                <li>Shipping Policies</li>
+                <li>Return Policies</li>
+                <li>Terms and Conditions</li>
             </ul>
         </div>
         <hr>
-        
-        <p>2026 BiteBox.  All Rights Reserved</p>
+        <p>2026 BiteBox. All Rights Reserved</p>
     </footer>
-
 </body>
 
 </html>

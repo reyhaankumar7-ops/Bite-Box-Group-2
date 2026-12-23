@@ -17,18 +17,33 @@
       |
       <a href="About.html">About</a>
       |
-      <a href="Services.html"> Services</a>
+      <a href="Services.html">Services</a>
       |
       <a href="Contact.html">Contact</a>
+      |
+      <a href="cart.html">Cart</a>
     </div>
   </nav>
 
-  <main>
+  <main class="menu-page">
+    <div class="search-filter">
+    <input type="text" id="searchinput" placeholder="Search for Cravings">
+
+    <select id="categoryFilter">
+    <option value="all">All</option>
+    <option value="Pizza">Pizza</option>
+    <option value="Burger">Burger</option>
+    <option value="Pasta">Pasta</option>
+    <option value="veg">Veg</option>
+    <option value="Sandwich">Sandwhich</option>
+    </select>
+</div>
+
     <!--Popular dishes-->
     <h2>Our Popular Dishes</h2>
-    <div>
+    <div class="menu-dishes">
       <!--Piza-->
-      <div>
+      <div class="menu-dish-card" data-category="veg">
         <img src="assets/images/pizza.png" alt="Pizza" width="250" height="180">
         <h3>Cheesy Veg Pizza</h3>
         <p>
@@ -37,13 +52,13 @@
          <p>price : <del>299</del> 199</p>
         <div>
           <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
-          <button>Add to Card</button>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
         </div>
       </div>
 
 
       <!--Burger-->
-      <div>
+      <div class="menu-dish-card" data-category="veg">
         <img src="assets/images/burger.png" alt="Pizza" width="250" height="180">
         <h3>Classic Cheese Burger</h3>
         <p>
@@ -52,12 +67,12 @@
          <p>price : <del>499</del> 189</p>
         <div>
           <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
-          <button>Add to Card</button>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
         </div>
       </div>
 
       <!--Pasta-->
-      <div>
+      <div class="menu-dish-card" data-category="veg">
         <img src="assets/images/pasta.png" alt="Pizza" width="250" height="180">
         <h3>Creamy White Sauce Pasta</h3>
         <p>
@@ -67,9 +82,320 @@
          <p>price : <del>399</del> 159</p>
         <div>
           <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
-          <button>Add to Card</button>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
         </div>
       </div>
+
+      <!-- chicken Biryani -->
+      <div class="menu-dish-card" data-category="non-veg">
+        <img src="../BiteBox/assets/images/chicken biryani.jpg" alt="Pizza" width="250" height="180">
+        <h3>Chicken Biryani</h3>
+        <p>
+         Aromatic rice dish made with tender chicken, fragrant spices, and perfectly cooked basmati rice.
+        </p>
+         <p>price : <del>1299</del> 599</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Masala Dosa-->
+      <div class="menu-dish-card" data-category="veg">
+        <img src="../BiteBox/assets/images/masala dosa.jpg" alt="Pizza" width="250" height="180">
+        <h3>Masala Dosa</h3>
+        <p>
+          A crispy golden South Indian dosa filled with deliciously spiced potato masala.
+        </p>
+         <p>price : <del>399</del> 299</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Noodles-->
+      <div class="menu-dish-card" data-category="chinese">
+        <img src="assets/images/noodles.jpg" alt="Pizza" width="250" height="180">
+        <h3>Noodles</h3>
+        <p>
+        Delicious, flavorful noodles tossed with fresh vegetables and aromatic spices.
+        </p>
+         <p>price : <del>359</del> 249</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Pancakes-->
+      <div class="menu-dish-card" data-category="cake">
+        <img src="assets/images/pancakes.jpg" alt="Pan cakes" width="250" height="180">
+        <h3>Pancakes</h3>
+        <p>
+          Fluffy, golden-brown pancakes topped with delicious sweetness.
+        </p>
+         <p>price : <del>399</del> 159</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+
+       <!--Ramen-->
+      <div class="menu-dish-card" data-category="Japanese">
+        <img src="assets/images/ramen.jpg" alt="Pizza" width="250" height="180">
+        <h3>Ramen</h3>
+        <p>
+         Japanese noodle soup made with flavorful broth, springy noodles, fresh vegetables.
+        </p>
+         <p>price : <del>849</del> 559</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Salad-->
+      <div class="menu-dish-card" data-category="veg">
+        <img src="assets/images/salad.jpg" alt="Pizza" width="250" height="180">
+        <h3>Salad</h3>
+        <p>
+         Fresh, healthy, and delicious salad made with crisp vegetables and nutritious ingredients.
+        </p>
+         <p>price : <del>299</del> 148</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Samosa-->
+      <div class="menu-dish-card" data-category="veg">
+        <img src="assets/images/samosa.jpg" alt="Pizza" width="250" height="180">
+        <h3>Samosa</h3>
+        <p>
+         A crispy, golden-brown Indian snack filled with deliciously spiced potatoes and peas, bursting with flavour in every bite.
+        </p>
+         <p>price : <del>99</del> 49</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Sandwich-->
+      <div class="menu-dish-card" data-category="veg">
+        <img src="assets/images/sandwich.jpg" alt="Pizza" width="250" height="180">
+        <h3>Sandwich</h3>
+        <p>
+        Food made with slices of bread filled with vegetables, cheese, sauces.
+        </p>
+         <p>price : <del>149</del> 99</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Ice-Cream-->
+      <div class="menu-dish-card" data-category="desert">
+        <img src="assets/images/vanilla icecream.jpg" alt="Pizza" width="250" height="180">
+        <h3>Vanilla Ice-Cream</h3>
+        <p>
+         Creamy frozen dessert that brings sweetness, happiness, and refreshment with every scoop.
+        </p>
+         <p>price : <del>89</del> 59</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Veg Momos-->
+      <div class="menu-dish-card" data-category="chinese">
+        <img src="assets/images/veg momos.jpg" alt="Pizza" width="250" height="180">
+        <h3>Veg Momos</h3>
+        <p>
+        Delicious steamed dumplings stuffed with fresh vegetables and aromatic spices.
+        </p>
+         <p>price : <del>399</del> 289</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Waffle-->
+      <div class="menu-dish-card" data-category="desert">
+        <img src="assets/images/waffel.jpg" alt="Pizza" width="250" height="180">
+        <h3>Waffle</h3>
+        <p>
+         Crispy golden waffle with a soft, fluffy centre, topped with delicious sweetness.
+        </p>
+         <p>price : <del>599</del> 499</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Cookies-->
+      <div class="menu-dish-card" data-category="desert">
+        <img src="assets/images/cookies.jpg" alt="Pizza" width="250" height="180">
+        <h3>Cookies</h3>
+        <p>
+         Cookies are delicious, crispy, and freshly baked treats filled with irresistible sweetness.
+        </p>
+         <p>price : <del>199</del> 139</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Buritto-->
+      <div class="menu-dish-card" >
+        <img src="assets/images/buritto.jpg" alt="Pizza" width="250" height="180">
+        <h3>Buritto</h3>
+        <p>
+         Mexican dish made with a soft tortilla wrapped.
+        </p>
+         <p>price : <del>349</del> 299</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Chicken Momos-->
+      <div class="menu-dish-card">
+        <img src="assets/images/chicken momos.jpg" alt="Pizza" width="250" height="180">
+        <h3>Chicken Momos</h3>
+        <p>
+         Delicious steamed dumplings stuffed with juicy, flavorful chicken filling.
+        </p>
+         <p>price : <del>599</del> 489</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Idli-->
+      <div class="menu-dish-card">
+        <img src="assets/images/idli.jpg" alt="Pizza" width="250" height="180">
+        <h3>Idli</h3>
+        <p>
+         Steamed South Indian rice cake, traditionally served with coconut chutney and sambar.
+        </p>
+         <p>price : <del>79</del> 59</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Kebab-->
+      <div class="menu-dish-card">
+        <img src="assets/images/kebab.jpg" alt="Pizza" width="250" height="180">
+        <h3>Kebab</h3>
+        <p>
+         Made from seasoned, marinated meat, grilled to perfection.
+        </p>
+         <p>price : <del>559</del> 339</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Cheese Burger-->
+      <div class="menu-dish-card">
+        <img src="assets/images/cheese burger.jpg" alt="Pizza" width="250" height="180">
+        <h3>Cheese Burger</h3>
+        <p>
+         Regular burger topped with extra cheese. 
+        </p>
+         <p>price : <del>199</del> 149</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+       <!--Chiken Burger-->
+      <div class="menu-dish-card">
+        <img src="assets/images/chicken burger.jpg" alt="Pizza" width="250" height="180">
+        <h3>Chiken Burger</h3>
+        <p>
+        Chicken smoked patty wrapped in flavours.
+        </p>
+         <p>price : <del>249</del> 199</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+      <!--Chicken Ham Burger-->
+      <div class="menu-dish-card">
+        <img src="assets/images/burger.jpg" alt="Pizza" width="250" height="180">
+        <h3>Chicken Ham Burger</h3>
+        <p>
+         Smoked ham burger full of flavours and happiness.
+        </p>
+         <p>price : <del>399</del> 299</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+      <!--Chicken Nuggets-->
+      <div class="menu-dish-card">
+        <img src="assets/images/chicken nuggets.jpg" alt="Pizza" width="250" height="180">
+        <h3>Chicken Nuggets</h3>
+        <p>
+         Chicken nuggets, tender and juicy on the inside, served with delicious flavours in every bite.
+        </p>
+         <p>price : <del>499</del> 399</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+      <!--Chicken Wrap-->
+      <div class="menu-dish-card">
+        <img src="assets/images/chicken wrap.jpg" alt="Pizza" width="250" height="180">
+        <h3>Chicken Wrap</h3>
+        <p>
+         Chicken Wraped in fresh tortilla.
+        </p>
+         <p>price : <del>279</del> 229</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+      <!--Margherita Pizza-->
+      <div class="menu-dish-card">
+        <img src="assets/images/pizza.jpg" alt="Pizza" width="250" height="180">
+        <h3>Margherita Pizza</h3>
+        <p>
+         A classic Italian delight topped with fresh tomatoes, creamy mozzarella.
+        </p>
+         <p>price : <del>449</del> 398</p>
+        <div>
+          <a href="./orderprocessing.html"><button class="order-now-btn">Order Now</button></a>
+          <button class="add-btn" onClick="addToCart(this)">Add to Card</button>
+        </div>
+      </div>
+
+      
     </div>
     <!--Food Categories-->
     <h2>Food Categories</h2>
@@ -144,7 +470,8 @@
             </div>
         </div>
     </footer>
-
+    <script src="./JS/search-filter.js"></script>
+    <!-- <script src="./JS/script.js"></script> -->
 </body>
 
 </html>
